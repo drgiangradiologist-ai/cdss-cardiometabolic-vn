@@ -1,0 +1,58 @@
+[
+  {
+    "id": "EM-DKA", "pillar": "emergency", "conditions": ["t1dm", "t2dm"], "category": "admission",
+    "title": "Nhiễm toan ceton do ĐTĐ (DKA)",
+    "statement": "Chẩn đoán (đồng thuận 2024): glucose ≥11,1 mmol/L hoặc tiền sử ĐTĐ; β-hydroxybutyrate ≥3,0 mmol/L (hoặc ceton niệu ≥2+); pH <7,3 và/hoặc HCO3− <18 mmol/L. Mức nặng: pH <7,0 hoặc HCO3− <10. Xử trí: NaCl 0,9% bù dịch; insulin TM liều cố định 0,1 U/kg/giờ (chỉ khi K+ ≥3,5 mmol/L); bù kali; tiếp tục insulin nền; theo dõi glucose mỗi giờ, ceton, khí máu, điện giải mỗi 2–4 giờ; tìm yếu tố khởi phát; ngừng SGLT2i.",
+    "citations": [{ "sourceId": "ADA-HGC-2024" }, { "sourceId": "JBDS-DKA-2023" }, { "sourceId": "BYT-3879-2014" }],
+    "triggerSummary": "Ceton ≥3,0 + (pH <7,3 hoặc HCO3 <18).", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "EM-DKA-ICU", "pillar": "emergency", "conditions": ["t1dm", "t2dm"], "category": "admission",
+    "title": "Tiêu chí DKA cần HDU/ICU (JBDS)",
+    "statement": "Một trong: ceton máu >6,0 mmol/L; HCO3− <5 mmol/L; pH <7,0; K+ <3,5 mmol/L lúc vào; GCS <12; SpO2 <92% khí trời; HA tâm thu <90 mmHg; mạch >100 hoặc <60; khoảng trống anion >16.",
+    "citations": [{ "sourceId": "JBDS-DKA-2023" }],
+    "triggerSummary": "DKA kèm ≥1 tiêu chí nặng.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "EM-HHS", "pillar": "emergency", "conditions": ["t2dm"], "category": "admission",
+    "title": "Tăng áp lực thẩm thấu do tăng glucose (HHS)",
+    "statement": "Chẩn đoán (đồng thuận 2024): glucose ≥33,3 mmol/L (600 mg/dL); áp lực thẩm thấu hiệu dụng >300 mOsm/kg; β-hydroxybutyrate <3,0 mmol/L; pH ≥7,3 và HCO3− ≥15 mmol/L. Ưu tiên bù dịch NaCl 0,9% từ từ, theo dõi áp lực thẩm thấu và Na hiệu chỉnh; insulin liều thấp khi glucose không giảm thêm với bù dịch đơn thuần (hoặc khi có ceton); dự phòng huyết khối.",
+    "citations": [{ "sourceId": "ADA-HGC-2024" }, { "sourceId": "JBDS-HHS-2022" }],
+    "triggerSummary": "Glucose ≥33,3 + Osm hiệu dụng >300 + không nhiễm toan ceton đáng kể.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "EM-HHS-ICU", "pillar": "emergency", "conditions": ["t2dm"], "category": "admission",
+    "title": "Tiêu chí HHS cần HDU/ICU (JBDS)",
+    "statement": "Một trong: Osm >350 mOsm/kg; Na+ >160 mmol/L; pH <7,1; K+ <3,5 hoặc >6,0 mmol/L; GCS <12; SpO2 <92%; HA tâm thu <90 mmHg; mạch >100 hoặc <60; creatinine >200 µmol/L; hạ thân nhiệt; bệnh lý nặng kèm theo.",
+    "citations": [{ "sourceId": "JBDS-HHS-2022" }],
+    "triggerSummary": "HHS kèm ≥1 tiêu chí nặng.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "EM-EUDKA", "pillar": "emergency", "conditions": ["t2dm"], "category": "admission",
+    "title": "DKA thể đường huyết bình thường (liên quan SGLT2i)",
+    "statement": "Bệnh nhân dùng SGLT2i có ceton ≥3,0 và nhiễm toan nhưng glucose <11,1 mmol/L vẫn là DKA. Ngừng SGLT2i, xử trí như DKA kèm dịch có glucose sớm.",
+    "citations": [{ "sourceId": "ADA-HGC-2024" }, { "sourceId": "JBDS-DKA-2023" }],
+    "triggerSummary": "Đang dùng SGLT2i + ceton ≥3 + nhiễm toan.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "EM-HYPO-SEVERE", "pillar": "emergency", "conditions": ["t1dm", "t2dm"], "category": "admission",
+    "title": "Hạ đường huyết nặng – chỉ định theo dõi nội trú",
+    "statement": "Hạ ĐH mức 3 hoặc glucose <3,0 mmol/L kèm rối loạn ý thức: glucose TM/glucagon. Nhập viện nếu do sulfonylurea hoặc insulin tác dụng dài (nguy cơ tái phát), không hồi phục hoàn toàn, CKD nặng, không có người theo dõi tại nhà.",
+    "citations": [{ "sourceId": "ADA-SOC-2026", "section": "6" }, { "sourceId": "BYT-5481-2020" }],
+    "triggerSummary": "Hạ ĐH mức 2–3.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "EM-ELECTROLYTE", "pillar": "emergency", "conditions": ["ckd", "hf"], "category": "safety",
+    "title": "Rối loạn điện giải nặng",
+    "statement": "K+ <2,5 hoặc ≥6,5 mmol/L; Na+ <120 hoặc >160 mmol/L: nguy cơ đe dọa tính mạng – theo dõi monitor, xử trí cấp cứu, điều chỉnh Na+ không quá nhanh (nguy cơ hủy myelin). K+ 2,5–2,9 hoặc 6,0–6,4; Na+ 120–124: cần xử trí trong ngày.",
+    "citations": [{ "sourceId": "KDIGO-CKD-2024" }, { "sourceId": "ESC-HF-2021" }],
+    "triggerSummary": "K+ hoặc Na+ ngoài ngưỡng an toàn.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "EM-MYXEDEMA", "pillar": "emergency", "conditions": ["hypothyroid"], "category": "admission",
+    "title": "Hôn mê phù niêm",
+    "statement": "Suy giáp kèm rối loạn ý thức, hạ thân nhiệt, chậm nhịp, giảm thông khí, hạ Na+: ICU; levothyroxine TM, hydrocortisone trước/kèm levothyroxine cho tới khi loại trừ suy thượng thận; hỗ trợ hô hấp, ủ ấm thụ động.",
+    "citations": [{ "sourceId": "ATA-HYPO-2014" }, { "sourceId": "BYT-3879-2014" }],
+    "triggerSummary": "Suy giáp + rối loạn ý thức/hạ thân nhiệt.", "lastReviewed": "2026-12"
+  }
+]

@@ -1,0 +1,199 @@
+[
+  {
+    "id": "LP-LDL-TARGET",
+    "pillar": "lipid_obesity",
+    "conditions": [
+      "dyslipidemia",
+      "ascvd_cad",
+      "t2dm",
+      "ckd"
+    ],
+    "category": "target",
+    "title": "Đích LDL-C theo phân tầng nguy cơ tim mạch",
+    "statement": "Nguy cơ rất cao: LDL-C <1,4 mmol/L (55 mg/dL) và giảm ≥50% so với nền. Nguy cơ cao: <1,8 mmol/L (70 mg/dL) và giảm ≥50%. Nguy cơ trung bình: <2,6 mmol/L (100 mg/dL). Nguy cơ thấp: <3,0 mmol/L (116 mg/dL). Đích phụ non-HDL-C: <2,2 / <2,6 / <3,4 mmol/L tương ứng.",
+    "citations": [
+      {
+        "sourceId": "ESC-EAS-DYS-2019",
+        "cor": "I",
+        "loe": "A"
+      },
+      {
+        "sourceId": "ESC-PREV-2021"
+      }
+    ],
+    "triggerSummary": "Có bộ lipid và đủ dữ liệu phân tầng nguy cơ.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "LP-STATIN-INTENSITY",
+    "pillar": "lipid_obesity",
+    "conditions": [
+      "dyslipidemia"
+    ],
+    "category": "drug_class",
+    "title": "Chọn cường độ hạ LDL-C theo % cần giảm",
+    "statement": "Ước tính: statin cường độ trung bình giảm ~30–49%; cường độ cao (atorvastatin 40–80 mg, rosuvastatin 20–40 mg) giảm ~≥50%; thêm ezetimibe giảm thêm ~20–25%; thêm PCSK9i giảm thêm ~60%. Chọn phác đồ theo % giảm cần thiết để đạt đích; kiểm tra lipid sau 4–12 tuần.",
+    "drugClasses": [
+      "statin",
+      "ezetimibe",
+      "pcsk9i"
+    ],
+    "citations": [
+      {
+        "sourceId": "ESC-EAS-DYS-2019",
+        "section": "Statin/ezetimibe/PCSK9i",
+        "cor": "I",
+        "loe": "B"
+      }
+    ],
+    "cautions": [
+      "Statin: chống chỉ định khi mang thai/cho con bú; thận trọng bệnh gan tiến triển (men gan >3× ULN)",
+      "Rosuvastatin: CrCl <30 khởi đầu 5 mg, tối đa 10 mg"
+    ],
+    "triggerSummary": "LDL-C hiện tại cao hơn đích.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "LP-TG-SEVERE",
+    "pillar": "lipid_obesity",
+    "conditions": [
+      "dyslipidemia"
+    ],
+    "category": "safety",
+    "title": "Tăng triglycerid nặng – nguy cơ viêm tụy",
+    "statement": "TG >5,6 mmol/L (500 mg/dL): ưu tiên giảm TG để phòng viêm tụy cấp – kiêng rượu, hạn chế đường/chất béo, kiểm soát glucose, cân nhắc fibrate. TG 1,5–5,6 mmol/L ở người nguy cơ cao đang dùng statin: cân nhắc icosapent ethyl liều cao.",
+    "drugClasses": [
+      "fibrate",
+      "omega3"
+    ],
+    "citations": [
+      {
+        "sourceId": "ESC-EAS-DYS-2019",
+        "cor": "IIa",
+        "loe": "B"
+      },
+      {
+        "sourceId": "BYT-3879-2014"
+      }
+    ],
+    "triggerSummary": "TG ≥5,6 mmol/L hoặc TG 1,5–5,6 ở người nguy cơ cao.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "LP-METS",
+    "pillar": "lipid_obesity",
+    "conditions": [
+      "obesity",
+      "dyslipidemia",
+      "htn",
+      "prediabetes"
+    ],
+    "category": "diagnosis",
+    "title": "Hội chứng chuyển hóa (tiêu chuẩn hài hòa, vòng eo châu Á)",
+    "statement": "≥3/5 tiêu chí: vòng eo ≥90 cm (nam) / ≥80 cm (nữ); TG ≥1,7 mmol/L hoặc đang điều trị; HDL-C <1,0 (nam) / <1,3 mmol/L (nữ) hoặc đang điều trị; HA ≥130/85 hoặc đang điều trị; glucose đói ≥5,6 mmol/L hoặc đang điều trị.",
+    "citations": [
+      {
+        "sourceId": "IDF-METS-2009"
+      }
+    ],
+    "triggerSummary": "Có đủ ≥3 tiêu chí đánh giá được.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "OB-ASIAN-BMI",
+    "pillar": "lipid_obesity",
+    "conditions": [
+      "obesity"
+    ],
+    "category": "diagnosis",
+    "title": "Phân loại BMI theo ngưỡng châu Á",
+    "statement": "Gầy <18,5; bình thường 18,5–22,9; thừa cân 23–24,9; béo phì độ I 25–29,9; béo phì độ II ≥30 kg/m². Kết hợp vòng eo để đánh giá béo bụng.",
+    "citations": [
+      {
+        "sourceId": "BYT-2892-2022"
+      },
+      {
+        "sourceId": "WHO-ASIA-BMI-2004"
+      }
+    ],
+    "triggerSummary": "Có cân nặng và chiều cao.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "OB-MGMT",
+    "pillar": "lipid_obesity",
+    "conditions": [
+      "obesity"
+    ],
+    "category": "drug_class",
+    "title": "Điều trị thừa cân/béo phì",
+    "statement": "Mục tiêu giảm 5–10% cân nặng trong 3–6 tháng bằng thay đổi lối sống (giảm 500–750 kcal/ngày, vận động ≥150 phút/tuần). Thuốc (GLP-1 RA như liraglutide/semaglutide, tirzepatide, orlistat) cân nhắc khi béo phì hoặc thừa cân có bệnh đồng mắc không đạt mục tiêu bằng lối sống – đối chiếu ngưỡng BMI chỉ định trong QĐ 2892/QĐ-BYT. Phẫu thuật chuyển hóa: ASMBS/IFSO 2022 khuyến cáo BMI ≥35, cân nhắc BMI 30–34,9 có bệnh chuyển hóa; với người châu Á, ngưỡng hạ xuống (cân nhắc từ BMI ≥27,5).",
+    "drugClasses": [
+      "glp1ra",
+      "tirzepatide",
+      "orlistat"
+    ],
+    "citations": [
+      {
+        "sourceId": "BYT-2892-2022"
+      },
+      {
+        "sourceId": "ADA-SOC-2026",
+        "section": "8"
+      },
+      {
+        "sourceId": "ASMBS-IFSO-2022"
+      }
+    ],
+    "cautions": [
+      "GLP-1 RA/tirzepatide: chống chỉ định khi mang thai, tiền sử MTC/MEN2"
+    ],
+    "triggerSummary": "BMI ≥23 (châu Á) hoặc có chẩn đoán béo phì.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "LP-SCORE2",
+    "pillar": "lipid_obesity",
+    "conditions": [
+      "dyslipidemia",
+      "htn"
+    ],
+    "category": "diagnosis",
+    "title": "SCORE2 – nguy cơ biến cố tim mạch 10 năm (người 40–69 tuổi, chưa có ASCVD/ĐTĐ/CKD/FH)",
+    "statement": "Ngưỡng theo tuổi: <50 tuổi: <2,5% thấp–trung bình; 2,5–<7,5% cao; ≥7,5% rất cao. 50–69 tuổi: <5%; 5–<10%; ≥10%. SCORE2 được hiệu chỉnh cho 4 vùng nguy cơ châu Âu – CHƯA được hiệu chỉnh cho dân số Việt Nam: chỉ dùng tham khảo và chọn vùng nguy cơ phù hợp.",
+    "citations": [
+      {
+        "sourceId": "ESC-PREV-2021",
+        "cor": "I",
+        "loe": "B"
+      },
+      {
+        "sourceId": "SCORE2-2021"
+      }
+    ],
+    "triggerSummary": "40–69 tuổi, có HA tâm thu, cholesterol toàn phần, HDL-C, không thuộc nhóm nguy cơ xếp loại trực tiếp.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "LP-TG-RESIDUAL",
+    "pillar": "lipid_obesity",
+    "conditions": [
+      "dyslipidemia"
+    ],
+    "category": "drug_class",
+    "title": "Tăng triglycerid tồn dư trên nền statin",
+    "statement": "Người nguy cơ cao/rất cao đang dùng statin có TG 1,5–5,6 mmol/L: tối ưu lối sống, kiểm soát glucose, hạn chế rượu; có thể cân nhắc icosapent ethyl liều cao (2 g × 2 lần/ngày) phối hợp statin. Fibrate không giảm biến cố tim mạch khi phối hợp statin ở nhóm này.",
+    "drugClasses": [
+      "omega3"
+    ],
+    "citations": [
+      {
+        "sourceId": "ESC-EAS-DYS-2019",
+        "cor": "IIb",
+        "loe": "B"
+      }
+    ],
+    "triggerSummary": "TG 1,5–5,6 + nguy cơ cao/rất cao + đang dùng statin.",
+    "lastReviewed": "2026-12"
+  }
+]

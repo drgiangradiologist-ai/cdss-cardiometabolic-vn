@@ -1,0 +1,96 @@
+[
+  {
+    "id": "DM-DX-CRITERIA", "pillar": "diabetes", "conditions": ["t2dm", "prediabetes"], "category": "diagnosis",
+    "title": "Tiêu chuẩn chẩn đoán ĐTĐ / tiền ĐTĐ",
+    "statement": "ĐTĐ: HbA1c ≥6,5% hoặc đường huyết đói ≥7,0 mmol/L hoặc ĐH 2 giờ sau NPDNG 75 g ≥11,1 mmol/L hoặc ĐH bất kỳ ≥11,1 mmol/L kèm triệu chứng. Nếu không có triệu chứng rõ, cần xét nghiệm lần 2 để xác nhận. Tiền ĐTĐ: HbA1c 5,7–6,4% hoặc ĐH đói 5,6–6,9 mmol/L hoặc ĐH 2 giờ 7,8–11,0 mmol/L.",
+    "citations": [{ "sourceId": "BYT-5481-2020" }, { "sourceId": "BYT-3087-2023" }, { "sourceId": "ADA-SOC-2026", "section": "2" }],
+    "triggerSummary": "Có HbA1c/ĐH đói/OGTT nhưng chưa có chẩn đoán ĐTĐ.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "DM-A1C-TARGET", "pillar": "diabetes", "conditions": ["t2dm", "t1dm"], "category": "target",
+    "title": "Mục tiêu HbA1c cá thể hóa",
+    "statement": "Đa số người lớn không mang thai: HbA1c <7% nếu đạt được an toàn, không hạ đường huyết đáng kể. Nới lỏng (<8%) ở người cao tuổi, suy yếu, tiền sử hạ ĐH nặng, CKD nặng hoặc kỳ vọng sống hạn chế.",
+    "citations": [{ "sourceId": "BYT-5481-2020" }, { "sourceId": "ADA-SOC-2026", "section": "6", "cor": "A" }],
+    "triggerSummary": "Có chẩn đoán ĐTĐ típ 1/2 (không mang thai).", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "DM-SGLT2-ORGAN", "pillar": "diabetes", "conditions": ["t2dm", "hf", "ckd"], "category": "drug_class",
+    "title": "Ức chế SGLT2 – bảo vệ tim–thận (độc lập HbA1c và metformin)",
+    "statement": "Ở ĐTĐ típ 2 có suy tim (mọi phân suất tống máu) và/hoặc CKD (eGFR ≥20 mL/ph/1,73m²), ưu tiên SGLT2i có bằng chứng (empagliflozin, dapagliflozin) để giảm nhập viện suy tim và tiến triển bệnh thận, không phụ thuộc HbA1c nền. Hiệu quả hạ glucose giảm khi eGFR <45 nhưng lợi ích tim–thận vẫn duy trì; tiếp tục đến khi lọc máu.",
+    "drugClasses": ["sglt2i"],
+    "citations": [{ "sourceId": "KDIGO-DM-2022", "section": "Rec 1.3.1", "cor": "1", "loe": "A" }, { "sourceId": "ESC-DM-2023", "cor": "I", "loe": "A" }, { "sourceId": "ADA-SOC-2026", "section": "9, 10, 11", "cor": "A" }, { "sourceId": "BYT-5481-2020" }],
+    "cautions": ["Tạm ngừng khi bệnh cấp, nhịn ăn, 3 ngày trước phẫu thuật (nguy cơ DKA thể đường huyết bình thường)", "Giảm liều SU/insulin để tránh hạ ĐH", "eGFR giảm thoáng qua đầu điều trị là dự kiến", "Vệ sinh sinh dục (nhiễm nấm)"],
+    "triggerSummary": "ĐTĐ2 + (suy tim hoặc CKD) và eGFR ≥20, không mang thai.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "DM-GLP1-ASCVD", "pillar": "diabetes", "conditions": ["t2dm", "ascvd_cad", "ascvd_stroke", "ascvd_pad", "obesity", "ckd"], "category": "drug_class",
+    "title": "GLP-1 RA có lợi ích tim mạch đã chứng minh",
+    "statement": "ĐTĐ típ 2 có bệnh tim mạch do xơ vữa (hoặc nguy cơ rất cao), béo phì, hoặc CKD cần thêm hạ glucose: ưu tiên GLP-1 RA có bằng chứng (semaglutide, liraglutide, dulaglutide). Không cần chỉnh liều theo eGFR với các thuốc này; dùng được khi eGFR thấp.",
+    "drugClasses": ["glp1ra"],
+    "citations": [{ "sourceId": "ESC-DM-2023", "cor": "I", "loe": "A" }, { "sourceId": "ADA-SOC-2026", "section": "9, 10", "cor": "A" }, { "sourceId": "KDIGO-DM-2022", "section": "Rec 4.2.1", "cor": "1", "loe": "B" }],
+    "cautions": ["Chống chỉ định: tiền sử bản thân/gia đình ung thư tuyến giáp thể tủy hoặc MEN2", "Thận trọng tiền sử viêm tụy", "Mất nước do nôn/tiêu chảy có thể gây tổn thương thận cấp", "Ngừng ≥2 tháng trước khi dự định có thai (semaglutide)"],
+    "triggerSummary": "ĐTĐ2 + ASCVD/béo phì/CKD, không mang thai.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "DM-METFORMIN", "pillar": "diabetes", "conditions": ["t2dm"], "category": "drug_class",
+    "title": "Metformin – nền tảng hạ glucose (theo eGFR)",
+    "statement": "Metformin là lựa chọn đầu tay hạ glucose khi không có chống chỉ định. eGFR ≥45: liều thường; 30–44: không khởi trị mới, giảm liều tối đa 1000 mg/ngày; <30: chống chỉ định. Theo dõi eGFR 3–6 tháng/lần khi eGFR <60 và vitamin B12 khi dùng lâu dài.",
+    "drugClasses": ["biguanide"],
+    "citations": [{ "sourceId": "BYT-5481-2020" }, { "sourceId": "KDIGO-DM-2022", "section": "Rec 4.1.1", "cor": "1", "loe": "B" }, { "sourceId": "ADA-SOC-2026", "section": "9" }, { "sourceId": "LABEL" }],
+    "cautions": ["Tạm ngừng khi nhiễm toan, sốc, thiếu oxy mô, suy tim mất bù, tổn thương thận cấp", "Thuốc cản quang iod: ngừng nếu eGFR <30 hoặc có AKI"],
+    "triggerSummary": "ĐTĐ2, không mang thai (GDM xem thẻ riêng).", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "DM-INSULIN-INDICATION", "pillar": "diabetes", "conditions": ["t2dm"], "category": "drug_class",
+    "title": "Cân nhắc khởi trị insulin",
+    "statement": "Cân nhắc insulin khi có dấu hiệu dị hóa (sụt cân, ceton niệu), triệu chứng tăng glucose rõ, HbA1c >10% hoặc glucose ≥16,7 mmol/L. Ở CKD giai đoạn 4–5 giảm liều insulin và tăng tần suất theo dõi do giảm thanh thải insulin.",
+    "drugClasses": ["insulin"],
+    "citations": [{ "sourceId": "ADA-SOC-2026", "section": "9", "cor": "E" }, { "sourceId": "BYT-5481-2020" }],
+    "triggerSummary": "HbA1c >10% hoặc glucose ≥16,7 mmol/L hoặc ketone tăng.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "DM-AVOID-HF", "pillar": "diabetes", "conditions": ["t2dm", "hf"], "category": "safety",
+    "title": "Thuốc hạ glucose cần tránh khi suy tim",
+    "statement": "Tránh thiazolidinedione (pioglitazone) ở bệnh nhân suy tim do giữ dịch và tăng nhập viện suy tim; tránh saxagliptin (tăng nhập viện suy tim). Ưu tiên SGLT2i, GLP-1 RA, metformin (nếu eGFR cho phép), linagliptin/sitagliptin trung tính.",
+    "citations": [{ "sourceId": "ESC-HF-2021" }, { "sourceId": "ESC-DM-2023" }, { "sourceId": "ADA-SOC-2026", "section": "10" }],
+    "triggerSummary": "ĐTĐ2 + suy tim.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "DM-T1-INSULIN", "pillar": "diabetes", "conditions": ["t1dm"], "category": "drug_class",
+    "title": "ĐTĐ típ 1 – insulin nền + bữa (hoặc bơm)",
+    "statement": "ĐTĐ típ 1 cần insulin suốt đời theo phác đồ nền–bữa (MDI) hoặc bơm insulin, ưu tiên insulin analog; tự theo dõi glucose/CGM; giáo dục đếm carbohydrate và xử trí ngày ốm. Không dùng SGLT2i thường quy (tăng nguy cơ DKA).",
+    "drugClasses": ["insulin"],
+    "citations": [{ "sourceId": "BYT-DTD1" }, { "sourceId": "ADA-SOC-2026", "section": "9", "cor": "A" }],
+    "triggerSummary": "Có chẩn đoán ĐTĐ típ 1.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "DM-GDM-DX", "pillar": "diabetes", "conditions": ["gdm"], "category": "diagnosis",
+    "title": "Chẩn đoán ĐTĐ thai kỳ (NPDNG 75 g, tuần 24–28)",
+    "statement": "Chẩn đoán ĐTĐ thai kỳ khi ≥1 giá trị đạt: đói ≥5,1 mmol/L; 1 giờ ≥10,0 mmol/L; 2 giờ ≥8,5 mmol/L. Tầm soát ĐTĐ có sẵn từ lần khám đầu ở người có nguy cơ.",
+    "citations": [{ "sourceId": "IADPSG-2010" }, { "sourceId": "BYT-5481-2020" }, { "sourceId": "ADA-SOC-2026", "section": "2, 15" }],
+    "triggerSummary": "Đang mang thai và có kết quả OGTT.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "DM-GDM-MGMT", "pillar": "diabetes", "conditions": ["gdm", "pregestational_dm"], "category": "drug_class",
+    "title": "Quản lý ĐTĐ khi mang thai",
+    "statement": "Mục tiêu glucose: đói <5,3 mmol/L; 1 giờ sau ăn <7,8; 2 giờ sau ăn <6,7 mmol/L. Liệu pháp dinh dưỡng + vận động là nền tảng; insulin là thuốc ưu tiên khi không đạt mục tiêu. Metformin và glibenclamide qua nhau thai, không phải lựa chọn đầu tay. Ngừng SGLT2i, GLP-1 RA, DPP-4i, TZD. Làm lại NPDNG 75 g ở tuần 4–12 sau sinh.",
+    "drugClasses": ["insulin"],
+    "citations": [{ "sourceId": "ADA-SOC-2026", "section": "15", "cor": "A" }, { "sourceId": "BYT-5481-2020" }],
+    "triggerSummary": "Mang thai + ĐTĐ (thai kỳ hoặc có trước).", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "DM-HYPO-MGMT", "pillar": "diabetes", "conditions": ["t1dm", "t2dm"], "category": "safety",
+    "title": "Hạ đường huyết – phân độ và xử trí",
+    "statement": "Mức 1: glucose <3,9 và ≥3,0 mmol/L; Mức 2: <3,0 mmol/L; Mức 3: biến cố nặng cần người khác hỗ trợ. Tỉnh: 15–20 g glucose uống, kiểm tra lại sau 15 phút. Không uống được/lơ mơ: glucose ưu trương tĩnh mạch hoặc glucagon. Rà soát và giảm liều sulfonylurea/insulin; SU gây hạ ĐH kéo dài cần theo dõi nội trú.",
+    "citations": [{ "sourceId": "ADA-SOC-2026", "section": "6", "cor": "B" }, { "sourceId": "BYT-5481-2020" }],
+    "triggerSummary": "Glucose <3,9 mmol/L hoặc biến cố hạ ĐH nặng.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "DM-STATIN", "pillar": "diabetes", "conditions": ["t2dm", "t1dm"], "category": "drug_class",
+    "title": "Statin cho người ĐTĐ",
+    "statement": "ĐTĐ 40–75 tuổi: ít nhất statin cường độ trung bình; cường độ cao nếu có ≥1 yếu tố nguy cơ tim mạch hoặc tổn thương cơ quan đích; có ASCVD: statin cường độ cao ± ezetimibe để đạt LDL-C <1,4 mmol/L (55 mg/dL).",
+    "drugClasses": ["statin"],
+    "citations": [{ "sourceId": "ADA-SOC-2026", "section": "10", "cor": "A" }, { "sourceId": "ESC-DM-2023" }, { "sourceId": "BYT-5481-2020" }],
+    "triggerSummary": "ĐTĐ ≥40 tuổi không mang thai.", "lastReviewed": "2026-12"
+  }
+]

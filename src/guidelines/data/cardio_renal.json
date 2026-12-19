@@ -1,0 +1,430 @@
+[
+  {
+    "id": "HTN-TARGET",
+    "pillar": "cardio_renal",
+    "conditions": [
+      "htn"
+    ],
+    "category": "target",
+    "title": "Đích huyết áp",
+    "statement": "ESC 2024: HA tâm thu điều trị 120–129 mmHg nếu dung nạp được (người ≥85 tuổi, suy yếu, hạ HA tư thế: thấp nhất mức hợp lý có thể đạt). ADA/ĐTĐ: <130/80 mmHg. KDIGO 2021 (CKD): HA tâm thu <120 mmHg khi đo chuẩn hóa và dung nạp. BYT 2010: <140/90 mmHg chung; <130/80 ở ĐTĐ/CKD.",
+    "citations": [
+      {
+        "sourceId": "ESC-HTN-2024",
+        "cor": "I",
+        "loe": "A"
+      },
+      {
+        "sourceId": "ADA-SOC-2026",
+        "section": "10"
+      },
+      {
+        "sourceId": "KDIGO-BP-2021",
+        "cor": "2",
+        "loe": "B"
+      },
+      {
+        "sourceId": "BYT-3192-2010"
+      },
+      {
+        "sourceId": "VNHA-THA-2022"
+      }
+    ],
+    "triggerSummary": "Có THA hoặc HA ≥140/90.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "HTN-COMBO",
+    "pillar": "cardio_renal",
+    "conditions": [
+      "htn"
+    ],
+    "category": "drug_class",
+    "title": "Phối hợp thuốc hạ áp",
+    "statement": "Đa số bệnh nhân THA đã xác định: khởi trị phối hợp 2 thuốc liều thấp, ưu tiên viên phối hợp cố định – ức chế hệ RAA (ACEi hoặc ARB) + chẹn kênh calci DHP hoặc lợi tiểu giống thiazide. Chưa đạt: phối hợp 3 thuốc (RAAi + CCB + thiazide-like). THA kháng trị: thêm spironolactone (nếu eGFR và K+ cho phép), hoặc chẹn beta/alpha. Không phối hợp ACEi + ARB.",
+    "drugClasses": [
+      "acei",
+      "arb",
+      "ccb_dhp",
+      "thiazide"
+    ],
+    "citations": [
+      {
+        "sourceId": "ESC-HTN-2024",
+        "cor": "I",
+        "loe": "B"
+      },
+      {
+        "sourceId": "VNHA-THA-2022"
+      },
+      {
+        "sourceId": "BYT-3192-2010"
+      }
+    ],
+    "triggerSummary": "THA không mang thai.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "HTN-PREG",
+    "pillar": "cardio_renal",
+    "conditions": [
+      "htn"
+    ],
+    "category": "drug_class",
+    "title": "Tăng huyết áp trong thai kỳ",
+    "statement": "Thuốc ưu tiên: labetalol, nifedipine phóng thích kéo dài, methyldopa. Chống chỉ định ACEi, ARB, ARNI, ức chế renin trực tiếp; tránh atenolol. Phụ nữ nguy cơ tiền sản giật cao: aspirin liều thấp từ tuần 12–16 theo chỉ định sản khoa.",
+    "drugClasses": [
+      "labetalol",
+      "ccb_dhp",
+      "methyldopa"
+    ],
+    "citations": [
+      {
+        "sourceId": "ESC-HTN-2024"
+      },
+      {
+        "sourceId": "BYT-3192-2010"
+      }
+    ],
+    "triggerSummary": "Mang thai + THA.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "HTN-EMERGENCY",
+    "pillar": "emergency",
+    "conditions": [
+      "htn"
+    ],
+    "category": "admission",
+    "title": "Cấp cứu tăng huyết áp vs. THA nặng không tổn thương cơ quan cấp",
+    "statement": "Cấp cứu THA: HA rất cao (thường ≥180/110–120 mmHg) KÈM tổn thương cơ quan đích cấp (đau ngực, phù phổi, thần kinh khu trú, AKI, bệnh võng mạc cấp, nghi bóc tách ĐMC, sản giật) → nhập ICU, thuốc hạ áp tĩnh mạch, hạ HA có kiểm soát theo bệnh cảnh. HA rất cao KHÔNG có tổn thương cấp: không hạ nhanh; tối ưu thuốc uống, tái khám trong vài ngày.",
+    "citations": [
+      {
+        "sourceId": "ESC-HTN-2024"
+      },
+      {
+        "sourceId": "ACC-AHA-HTN-2017"
+      },
+      {
+        "sourceId": "BYT-3192-2010"
+      }
+    ],
+    "triggerSummary": "HA tâm thu ≥180 hoặc tâm trương ≥110.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "HF-HFREF-GDMT",
+    "pillar": "cardio_renal",
+    "conditions": [
+      "hf"
+    ],
+    "category": "drug_class",
+    "title": "Suy tim EF giảm (≤40%) – 4 trụ cột",
+    "statement": "Khởi trị sớm và chỉnh liều tới đích cả 4 nhóm: (1) ARNI (sacubitril/valsartan) ưu tiên, hoặc ACEi/ARB; (2) chẹn beta có bằng chứng (bisoprolol, carvedilol, metoprolol succinate, nebivolol); (3) MRA (spironolactone/eplerenone) nếu eGFR >30 và K+ <5,0; (4) SGLT2i (dapagliflozin/empagliflozin). Lợi tiểu quai khi ứ dịch.",
+    "drugClasses": [
+      "arni",
+      "acei",
+      "arb",
+      "beta_blocker",
+      "mra",
+      "sglt2i",
+      "loop"
+    ],
+    "citations": [
+      {
+        "sourceId": "ESC-HF-2021",
+        "cor": "I",
+        "loe": "A"
+      }
+    ],
+    "cautions": [
+      "Kiểm tra K+ và creatinine 1–2 tuần sau khởi trị/tăng liều RAAi/MRA",
+      "ACEi → ARNI: ngưng ACEi ≥36 giờ (nguy cơ phù mạch)"
+    ],
+    "triggerSummary": "Suy tim với LVEF ≤40%.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "HF-HFPEF",
+    "pillar": "cardio_renal",
+    "conditions": [
+      "hf"
+    ],
+    "category": "drug_class",
+    "title": "Suy tim EF nhẹ giảm/bảo tồn (>40%)",
+    "statement": "SGLT2i (empagliflozin/dapagliflozin) giảm nhập viện suy tim/tử vong tim mạch; lợi tiểu khi ứ dịch; điều trị bệnh đồng mắc (THA, rung nhĩ, béo phì, ĐTĐ, CKD). Bằng chứng mới (finerenone – FINEARTS-HF; semaglutide ở HFpEF béo phì) cần đối chiếu khuyến cáo cập nhật.",
+    "drugClasses": [
+      "sglt2i",
+      "loop"
+    ],
+    "citations": [
+      {
+        "sourceId": "ESC-HF-2021",
+        "section": "2023 Focused Update",
+        "cor": "I",
+        "loe": "A"
+      }
+    ],
+    "triggerSummary": "Suy tim với LVEF >40% hoặc chưa rõ LVEF.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "HF-AVOID",
+    "pillar": "cardio_renal",
+    "conditions": [
+      "hf"
+    ],
+    "category": "safety",
+    "title": "Thuốc cần tránh trong suy tim",
+    "statement": "Tránh: chẹn kênh calci non-DHP (diltiazem, verapamil) ở HFrEF; thiazolidinedione; saxagliptin; NSAID; dronedarone ở suy tim nặng/mất bù.",
+    "citations": [
+      {
+        "sourceId": "ESC-HF-2021",
+        "cor": "III"
+      }
+    ],
+    "triggerSummary": "Suy tim.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "HF-ADHF",
+    "pillar": "emergency",
+    "conditions": [
+      "hf"
+    ],
+    "category": "admission",
+    "title": "Suy tim cấp/mất bù",
+    "statement": "Khó thở khi nghỉ, phù phổi, SpO2 <90%, HA tâm thu <90 mmHg hoặc giảm tưới máu → nhập viện; sốc tim/suy hô hấp → ICU/CCU. Lợi tiểu quai tĩnh mạch, oxy khi SpO2 <90%, tìm yếu tố khởi phát (hội chứng vành cấp, rối loạn nhịp, nhiễm trùng, THA không kiểm soát, ngừng thuốc).",
+    "citations": [
+      {
+        "sourceId": "ESC-HF-2021"
+      }
+    ],
+    "triggerSummary": "Suy tim + dấu hiệu mất bù.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "AF-OAC",
+    "pillar": "cardio_renal",
+    "conditions": [
+      "af"
+    ],
+    "category": "drug_class",
+    "title": "Rung nhĩ – dự phòng huyết khối (CHA2DS2-VA)",
+    "statement": "ESC 2024: CHA2DS2-VA ≥2 → khuyến cáo kháng đông đường uống; =1 → nên cân nhắc. DOAC (apixaban, rivaroxaban, edoxaban, dabigatran) ưu tiên hơn kháng vitamin K, TRỪ van tim cơ học hoặc hẹp van hai lá vừa–nặng (dùng warfarin). Chỉnh liều DOAC theo CrCl (Cockcroft–Gault), tuổi, cân nặng. Đánh giá và điều chỉnh yếu tố nguy cơ chảy máu, không dùng điểm chảy máu để từ chối kháng đông.",
+    "drugClasses": [
+      "doac",
+      "vka"
+    ],
+    "citations": [
+      {
+        "sourceId": "ESC-AF-2024",
+        "cor": "I",
+        "loe": "B"
+      },
+      {
+        "sourceId": "ACC-AHA-AF-2023"
+      }
+    ],
+    "triggerSummary": "Rung nhĩ.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "CAD-SECONDARY",
+    "pillar": "cardio_renal",
+    "conditions": [
+      "ascvd_cad",
+      "ascvd_stroke",
+      "ascvd_pad"
+    ],
+    "category": "drug_class",
+    "title": "Dự phòng thứ phát bệnh tim mạch do xơ vữa",
+    "statement": "Statin cường độ cao (± ezetimibe/PCSK9i) đạt LDL-C <1,4 mmol/L; aspirin 75–100 mg/ngày (hoặc clopidogrel nếu không dung nạp) nếu không có chỉ định kháng đông; chẹn beta/CCB điều trị đau thắt ngực; kiểm soát HA, glucose, bỏ thuốc lá, phục hồi chức năng tim.",
+    "drugClasses": [
+      "statin",
+      "antiplatelet"
+    ],
+    "citations": [
+      {
+        "sourceId": "ESC-CCS-2024",
+        "cor": "I",
+        "loe": "A"
+      },
+      {
+        "sourceId": "ESC-EAS-DYS-2019"
+      }
+    ],
+    "triggerSummary": "Có ASCVD.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "ACS-REDFLAG",
+    "pillar": "emergency",
+    "conditions": [
+      "ascvd_cad"
+    ],
+    "category": "admission",
+    "title": "Nghi hội chứng vành cấp",
+    "statement": "Đau ngực khi nghỉ/kéo dài, khó thở, ngất: ECG 12 chuyển đạo trong 10 phút, troponin độ nhạy cao (phác đồ 0/1 giờ hoặc 0/2 giờ), chuyển cơ sở có can thiệp mạch vành khi STEMI. Không xử trí ngoại trú.",
+    "citations": [
+      {
+        "sourceId": "ESC-ACS-2023",
+        "cor": "I",
+        "loe": "B"
+      }
+    ],
+    "triggerSummary": "Đau ngực khi nghỉ.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "CKD-RASI",
+    "pillar": "cardio_renal",
+    "conditions": [
+      "ckd",
+      "t2dm",
+      "htn"
+    ],
+    "category": "drug_class",
+    "title": "CKD có albumin niệu – ức chế RAA liều tối đa dung nạp",
+    "statement": "CKD có albumin niệu (UACR ≥30 mg/g) kèm ĐTĐ hoặc THA: ACEi hoặc ARB, chỉnh tới liều tối đa dung nạp. Kiểm tra creatinine và K+ trong 2–4 tuần sau khởi trị/tăng liều; chấp nhận creatinine tăng ≤30%. Không phối hợp ACEi + ARB.",
+    "drugClasses": [
+      "acei",
+      "arb"
+    ],
+    "citations": [
+      {
+        "sourceId": "KDIGO-DM-2022",
+        "cor": "1",
+        "loe": "B"
+      },
+      {
+        "sourceId": "KDIGO-CKD-2024"
+      },
+      {
+        "sourceId": "ADA-SOC-2026",
+        "section": "11",
+        "cor": "A"
+      }
+    ],
+    "cautions": [
+      "K+ >5,5 mmol/L: tạm ngừng/giảm liều, xử trí tăng kali",
+      "Chống chỉ định thai kỳ, tiền sử phù mạch, hẹp ĐM thận 2 bên"
+    ],
+    "triggerSummary": "UACR ≥30 mg/g + (ĐTĐ hoặc THA).",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "CKD-FINERENONE",
+    "pillar": "cardio_renal",
+    "conditions": [
+      "ckd",
+      "t2dm"
+    ],
+    "category": "drug_class",
+    "title": "Finerenone (MRA không steroid) cho ĐTĐ2 + CKD có albumin niệu",
+    "statement": "ĐTĐ típ 2 + CKD, UACR ≥30 mg/g dù đã dùng ACEi/ARB liều tối đa: cân nhắc finerenone nếu eGFR ≥25 và K+ ≤5,0 mmol/L. Liều khởi đầu 10 mg (eGFR 25–<60) hoặc 20 mg (eGFR ≥60). Theo dõi K+ sau 4 tuần.",
+    "drugClasses": [
+      "ns_mra"
+    ],
+    "citations": [
+      {
+        "sourceId": "KDIGO-DM-2022",
+        "cor": "2",
+        "loe": "A"
+      },
+      {
+        "sourceId": "ESC-DM-2023",
+        "cor": "I",
+        "loe": "A"
+      },
+      {
+        "sourceId": "ADA-SOC-2026",
+        "section": "11"
+      }
+    ],
+    "triggerSummary": "ĐTĐ2 + UACR ≥30 + eGFR ≥25 + K+ ≤5,0.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "CKD-STAGING",
+    "pillar": "cardio_renal",
+    "conditions": [
+      "ckd"
+    ],
+    "category": "monitoring",
+    "title": "Phân giai đoạn CKD (G/A) và tần suất theo dõi",
+    "statement": "Phân giai đoạn theo eGFR (G1–G5) và albumin niệu (A1–A3); bản đồ nhiệt KDIGO quyết định tần suất theo dõi/năm. Chuyển khám thận khi eGFR <30, UACR ≥300 mg/g kéo dài, eGFR giảm nhanh, kali bất thường dai dẳng hoặc THA kháng trị.",
+    "citations": [
+      {
+        "sourceId": "KDIGO-CKD-2024"
+      }
+    ],
+    "triggerSummary": "Có eGFR và/hoặc UACR.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "CKD-CONTRAST",
+    "pillar": "cardio_renal",
+    "conditions": [
+      "ckd",
+      "t2dm"
+    ],
+    "category": "safety",
+    "title": "Metformin và thuốc cản quang iod",
+    "statement": "Bệnh nhân dùng metformin có eGFR <30 hoặc tổn thương thận cấp: ngừng metformin trước/tại thời điểm dùng thuốc cản quang iod và chỉ dùng lại sau 48 giờ khi chức năng thận ổn định. eGFR ≥30 và không AKI: không cần ngừng.",
+    "citations": [
+      {
+        "sourceId": "ACR-CONTRAST"
+      }
+    ],
+    "triggerSummary": "Đang dùng metformin.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "EL-HYPERK",
+    "pillar": "emergency",
+    "conditions": [
+      "ckd",
+      "hf"
+    ],
+    "category": "safety",
+    "title": "Tăng kali máu",
+    "statement": "K+ ≥6,5 mmol/L hoặc thay đổi ECG: cấp cứu – calci gluconat TM, insulin + glucose, theo dõi monitor; loại trừ tan máu mẫu. K+ 5,5–6,4: tạm ngừng/giảm ACEi/ARB/ARNI/MRA/finerenone, ngừng bổ sung K+, NSAID; cân nhắc chất gắn kali. Không khởi trị MRA/finerenone khi K+ >5,0.",
+    "citations": [
+      {
+        "sourceId": "KDIGO-CKD-2024"
+      },
+      {
+        "sourceId": "ESC-HF-2021"
+      }
+    ],
+    "triggerSummary": "K+ ≥5,5 mmol/L.",
+    "lastReviewed": "2026-12"
+  },
+  {
+    "id": "LS-SMOKING",
+    "pillar": "cardio_renal",
+    "conditions": [
+      "htn",
+      "ascvd_cad",
+      "t2dm",
+      "dyslipidemia"
+    ],
+    "category": "lifestyle",
+    "title": "Cai thuốc lá",
+    "statement": "Ngừng hút thuốc hoàn toàn là can thiệp hiệu quả nhất giảm nguy cơ tim mạch. Tư vấn ngắn mỗi lần khám, kết hợp hỗ trợ dược lý (liệu pháp thay thế nicotine, varenicline hoặc bupropion) và theo dõi. Tránh hút thuốc thụ động.",
+    "citations": [
+      {
+        "sourceId": "ESC-PREV-2021",
+        "cor": "I",
+        "loe": "A"
+      },
+      {
+        "sourceId": "ADA-SOC-2026",
+        "section": "5"
+      }
+    ],
+    "triggerSummary": "Đang hút thuốc.",
+    "lastReviewed": "2026-12"
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "TH-HYPO-LT4", "pillar": "thyroid_endocrine", "conditions": ["hypothyroid"], "category": "drug_class",
+    "title": "Suy giáp – levothyroxine",
+    "statement": "Suy giáp rõ (TSH tăng, FT4 giảm): levothyroxine ~1,6 µg/kg/ngày ở người trẻ khỏe; người cao tuổi hoặc bệnh mạch vành khởi đầu 12,5–25 µg/ngày và tăng dần. Uống lúc đói, cách calci/sắt/PPI ≥4 giờ. Kiểm tra TSH sau 6–8 tuần mỗi lần chỉnh liều. Suy giáp dưới lâm sàng: cân nhắc điều trị khi TSH ≥10 mIU/L, có thai/dự định có thai hoặc triệu chứng.",
+    "drugClasses": ["levothyroxine"],
+    "citations": [{ "sourceId": "ATA-HYPO-2014" }, { "sourceId": "BYT-3879-2014" }],
+    "triggerSummary": "TSH tăng ± FT4 giảm hoặc có chẩn đoán suy giáp.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "TH-HYPER-ATD", "pillar": "thyroid_endocrine", "conditions": ["hyperthyroid", "graves"], "category": "drug_class",
+    "title": "Cường giáp – thuốc kháng giáp + chẹn beta",
+    "statement": "Graves: methimazole (thiamazole) là thuốc kháng giáp ưu tiên (trừ 3 tháng đầu thai kỳ và bão giáp). Chẹn beta (propranolol) kiểm soát triệu chứng giao cảm. Xét nghiệm công thức máu và men gan trước điều trị; dặn bệnh nhân ngừng thuốc và xét nghiệm ngay khi sốt/đau họng (mất bạch cầu hạt). Lựa chọn khác: I-131, phẫu thuật.",
+    "drugClasses": ["thionamide", "beta_blocker"],
+    "citations": [{ "sourceId": "ATA-HYPER-2016" }, { "sourceId": "ETA-GRAVES-2018" }, { "sourceId": "BYT-3879-2014" }],
+    "triggerSummary": "TSH thấp + FT4 tăng hoặc có chẩn đoán cường giáp/Graves.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "TH-PREG-HYPER", "pillar": "thyroid_endocrine", "conditions": ["hyperthyroid", "graves"], "category": "drug_class",
+    "title": "Cường giáp trong thai kỳ",
+    "statement": "Phân biệt nhiễm độc giáp thoáng qua do hCG (3 tháng đầu, TRAb âm) với Graves (TRAb dương). Graves cần điều trị: PTU trong 3 tháng đầu (methimazole có nguy cơ dị tật bẩm sinh), cân nhắc chuyển sang methimazole sau 3 tháng đầu. Dùng liều thấp nhất giữ FT4 ở mức giới hạn trên hoặc hơi trên giới hạn bình thường theo thai kỳ. Chống chỉ định I-131. Phối hợp sản khoa, theo dõi TRAb và tuyến giáp thai nhi.",
+    "drugClasses": ["thionamide"],
+    "citations": [{ "sourceId": "ATA-PREG-2017" }, { "sourceId": "ETA-GRAVES-2018" }],
+    "cautions": ["PTU: nguy cơ độc gan – theo dõi men gan"],
+    "triggerSummary": "Mang thai + cường giáp.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "TH-PREG-HYPO", "pillar": "thyroid_endocrine", "conditions": ["hypothyroid"], "category": "target",
+    "title": "Suy giáp trong thai kỳ",
+    "statement": "Khi có thai, tăng liều levothyroxine khoảng 20–30% (ví dụ thêm 2 liều/tuần) ngay khi thử thai dương tính. Mục tiêu TSH ở nửa dưới khoảng tham chiếu theo quý thai kỳ (nếu không có khoảng tham chiếu, TSH <2,5 mIU/L). Kiểm tra TSH mỗi 4 tuần đến giữa thai kỳ.",
+    "drugClasses": ["levothyroxine"],
+    "citations": [{ "sourceId": "ATA-PREG-2017" }],
+    "triggerSummary": "Mang thai + suy giáp.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "TH-STORM", "pillar": "emergency", "conditions": ["hyperthyroid", "graves"], "category": "admission",
+    "title": "Bão giáp – xử trí cấp cứu (ICU)",
+    "statement": "Điểm Burch–Wartofsky ≥45 gợi ý mạnh bão giáp; 25–44 là nguy cơ bão giáp. Xử trí tại ICU: chẹn beta (propranolol), PTU (ưu tiên do ức chế chuyển T4→T3), dung dịch iod ≥1 giờ sau thuốc kháng giáp, hydrocortisone, hạ sốt (tránh aspirin), điều trị yếu tố khởi phát và hỗ trợ.",
+    "citations": [{ "sourceId": "ATA-HYPER-2016" }, { "sourceId": "BYT-3879-2014" }],
+    "triggerSummary": "BWPS ≥25 hoặc có dấu hiệu nhiễm độc giáp nặng.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "TH-NODULE", "pillar": "thyroid_endocrine", "conditions": ["thyroid_nodule", "thyroid_cancer"], "category": "diagnosis",
+    "title": "Nhân giáp – đánh giá ban đầu",
+    "statement": "Định lượng TSH: TSH thấp → xạ hình tuyến giáp (nhân tăng hoạt thường không cần FNA). TSH bình thường/tăng → siêu âm phân tầng nguy cơ (ATA hoặc ACR TI-RADS); chọc hút tế bào kim nhỏ theo mẫu hình và kích thước (ATA 2015: nghi ngờ cao/trung bình ≥1 cm; thấp ≥1,5 cm; rất thấp ≥2 cm hoặc theo dõi). Kết quả tế bào học theo Bethesda.",
+    "citations": [{ "sourceId": "ATA-NODULE-2015", "cor": "Strong" }, { "sourceId": "BYT-3879-2014" }],
+    "triggerSummary": "Có nhân giáp.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "AD-STEROID-HPA", "pillar": "thyroid_endocrine", "conditions": ["adrenal_insufficiency"], "category": "safety",
+    "title": "Nguy cơ suy thượng thận do glucocorticoid",
+    "statement": "Dùng glucocorticoid toàn thân kéo dài (ví dụ ≥5 mg prednisolone tương đương/ngày trên 4 tuần) có nguy cơ ức chế trục HPA. Không ngừng đột ngột; giảm liều dần; hướng dẫn quy tắc ngày ốm (tăng liều khi sốt/bệnh) và liều stress khi phẫu thuật; cân nhắc đo cortisol sáng khi giảm tới liều sinh lý. Theo dõi glucose (tăng đường huyết do corticoid).",
+    "citations": [{ "sourceId": "ES-ESE-GIAI-2024" }],
+    "triggerSummary": "Corticoid ≥5 mg prednisolone tương đương/ngày × ≥4 tuần.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "AD-CRISIS", "pillar": "emergency", "conditions": ["adrenal_insufficiency"], "category": "admission",
+    "title": "Cơn suy thượng thận cấp",
+    "statement": "Nghi cơn suy thượng thận cấp (tụt huyết áp/sốc, nôn, đau bụng, Na giảm, K tăng ở bệnh nhân suy thượng thận hoặc dùng corticoid kéo dài): tiêm ngay hydrocortisone 100 mg TM, sau đó 200 mg/24 giờ, bù dịch NaCl 0,9%; không trì hoãn điều trị để chờ xét nghiệm.",
+    "citations": [{ "sourceId": "ES-PAI-2016" }, { "sourceId": "ES-ESE-GIAI-2024" }],
+    "triggerSummary": "Suy thượng thận/corticoid kéo dài + tụt HA/sốc hoặc nôn.", "lastReviewed": "2026-12"
+  },
+  {
+    "id": "TH-AMIODARONE", "pillar": "thyroid_endocrine", "conditions": ["af"], "category": "monitoring",
+    "title": "Amiodarone và chức năng tuyến giáp",
+    "statement": "Amiodarone có thể gây suy giáp hoặc nhiễm độc giáp. Đo TSH (± FT4) trước điều trị và mỗi 3–6 tháng.",
+    "citations": [{ "sourceId": "ATA-HYPER-2016" }, { "sourceId": "LABEL" }],
+    "triggerSummary": "Đang dùng amiodarone.", "lastReviewed": "2026-12"
+  }
+]
